@@ -1,0 +1,59 @@
+/* World Class Dojang hub: brand colors only (red #D03040, blue #20C0F0, white, black) + neutral greys. */
+:root {
+  --red: #D03040; --blue: #20C0F0; --black: #111; --white: #fff;
+  --line: #d9d9d9; --soft: #f4f4f4; --muted: #5b5b5b;
+  --r: 16px; --tap: 46px;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--font); color: var(--black); background: var(--white); font-size: 17px; line-height: 1.35; }
+h1, h2 { margin: 0; line-height: 1.15; letter-spacing: .01em; }
+.muted { color: var(--muted); } .small { font-size: .85rem; }
+.error { color: var(--red); font-weight: 700; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+a { color: inherit; }
+
+.btn { min-height: var(--tap); padding: 0 18px; border: 2px solid var(--black); border-radius: 999px; background: var(--white); font-weight: 800; letter-spacing: .02em; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.btn:disabled { opacity: .4; cursor: default; }
+.btn.primary { background: var(--red); border-color: var(--red); color: var(--white); }
+.btn.big { min-height: 54px; font-size: 1.1rem; width: 100%; }
+.btn.ghost-light { background: transparent; border-color: var(--white); color: var(--white); }
+
+.auth { max-width: 420px; margin: 0 auto; padding: 40px 20px; text-align: center; display: grid; gap: 12px; }
+.auth-logo { width: 140px; margin: 0 auto; }
+.auth h1 { font-size: 2rem; font-weight: 900; text-transform: uppercase; color: var(--red); }
+.auth form { display: grid; gap: 12px; text-align: left; margin-top: 8px; }
+.auth input { min-height: 52px; padding: 0 14px; border: 2px solid var(--black); border-radius: 10px; }
+#login-captcha { min-height: 70px; display: flex; justify-content: center; }
+
+.topbar { position: sticky; top: 0; z-index: 30; min-height: calc(64px + env(safe-area-inset-top)); display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 16px; padding-top: calc(8px + env(safe-area-inset-top)); background: var(--red); color: var(--white); }
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.brand img { width: 44px; height: 44px; background: var(--white); border-radius: 50%; padding: 2px; }
+.brand strong { display: block; font-size: 1.2rem; font-weight: 900; text-transform: uppercase; letter-spacing: .04em; }
+.brand small { display: block; opacity: .95; font-size: .8rem; }
+
+.picker { max-width: 980px; margin: 0 auto; padding: 28px 16px 80px; }
+.picker h1 { font-size: 1.7rem; font-weight: 900; text-transform: uppercase; letter-spacing: .02em; }
+.picker .lede { margin: 8px 0 22px; color: var(--muted); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.acard { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 22px 20px 20px; border: 3px solid var(--black); border-radius: var(--r); background: var(--white); text-decoration: none; box-shadow: 0 3px 0 var(--black); min-height: 160px; }
+.acard:hover { border-color: var(--red); box-shadow: 0 3px 0 var(--red); }
+.acard h2 { font-size: 1.25rem; font-weight: 900; text-transform: uppercase; letter-spacing: .03em; }
+.acard p { margin: 0; flex: 1 1 auto; color: var(--muted); }
+.acard .go { font-weight: 800; color: var(--red); }
+.acard.staff { border-color: var(--black); background: var(--soft); }
+.acard.staff:hover { border-color: var(--blue); box-shadow: 0 3px 0 var(--blue); }
+.acard.staff .go { color: var(--black); }
+.acard .tag { font-size: .7rem; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; background: var(--black); color: var(--white); border-radius: 999px; padding: 3px 10px; }
+
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  .brand strong { font-size: 1rem; }
+  .brand img { width: 38px; height: 38px; }
+  .picker h1 { font-size: 1.35rem; }
+  .acard { min-height: 0; }
+}

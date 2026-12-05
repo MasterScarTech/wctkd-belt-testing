@@ -1,0 +1,14 @@
+data/
+screenshots/
+__pycache__/
+
+# Secrets and local environment (never commit)
+.env
+.env.*
+!.env.example
+secrets/
+.secrets/
+*.pem
+*.key
+data/
+screenshots/
